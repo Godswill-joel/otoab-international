@@ -86,7 +86,7 @@ export const services = [
     subtitle: "& HVAC",
     description:
       "HVAC, refrigeration, ventilation, ductwork and mechanical equipment installation.",
-    image: "/images/services/mechanical.jpg",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795735113/769e6a288e801a8357ae7d51fdcbbe12_xolfvs.jpg",
     href: "/services#mechanical",
   },
   {
@@ -95,7 +95,7 @@ export const services = [
     subtitle: "Services",
     description:
       "Electrical installation, lighting, power distribution, generators and testing services.",
-    image: "/images/services/electrical.jpg",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734832/elect_yjyvp1.jpg",
     href: "/services#electrical",
   },
   {
@@ -104,7 +104,7 @@ export const services = [
     subtitle: "Services",
     description:
       "Water supply, drainage, sewage, pumps and sanitary plumbing solutions.",
-    image: "/images/services/plumbing.jpg",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734262/plumbing_q1pua1.jpg",
     href: "/services#plumbing",
   },
   {
@@ -113,7 +113,7 @@ export const services = [
     subtitle: "Protection",
     description:
       "Fire hydrants, sprinklers, alarms, extinguishers and fire protection systems.",
-    image: "/images/services/fire-protection.jpg",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734259/fire-prv_cyfhgy.jpg",
     href: "/services#fire-protection",
   },
   {
@@ -122,7 +122,7 @@ export const services = [
     subtitle: "Systems",
     description:
       "CCTV, access control, structured cabling, intercom and smart building systems.",
-    image: "/images/services/elv-systems.jpg",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734261/elv_c1xytj.jpg",
     href: "/services#elv",
   },
   {
@@ -131,7 +131,7 @@ export const services = [
     subtitle: "Maintenance",
     description:
       "Maintenance for HVAC, generators, electrical, plumbing and building systems.",
-    image: "/images/services/facility-maintenance.jpg",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734261/facility-ma_rd3bfx.jpg",
     href: "/services#facility-maintenance",
   },
 ];
