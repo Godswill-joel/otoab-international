@@ -3,11 +3,21 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { services } from "@/app/data/data";
 
 export default function ServicesPage() {
+  const shouldReduceMotion = useReducedMotion();
+  
+  const fadeUp = {
+    hidden: { opacity: 0, y: shouldReduceMotion ? 0 : 35 },
+    visible: {
+        opacity: 1,
+        y: 0,
+        transition: { duration: 0.8, ease: "easeOut" as const },
+    },
+};
   return (
     <main className="bg-white">
 
@@ -127,13 +137,21 @@ export default function ServicesPage() {
             </p>
           </div>
 
-          <Link
-            href="/contact"
-            className="inline-flex shrink-0 items-center gap-3 bg-red-600 px-8 py-4 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-gray-900"
-          >
-            Contact Us
-            <ArrowUpRight size={18} />
-          </Link>
+          <motion.div variants={fadeUp} className="mt-9">
+            <Link
+              href="/contact"
+              className="group inline-flex items-center gap-5 rounded-full bg-[#171717] py-4 pl-7 pr-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-red-600"
+            >
+              Contact US
+
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 transition-all duration-300 group-hover:bg-white group-hover:text-red-600">
+                <ArrowUpRight
+                  size={19}
+                  className="transition-transform duration-300 group-hover:rotate-45"
+                />
+              </span>
+            </Link>
+          </motion.div>
         </motion.div>
       </section>
 
@@ -189,11 +207,10 @@ function ServiceCard({
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true, amount: 0.4 }}
         transition={{ duration: 0.5, delay: 0.25 }}
-        className={`absolute top-1/2 z-10 hidden h-1 w-10 bg-red-600 md:block ${
-          reversed
+        className={`absolute top-1/2 z-10 hidden h-1 w-10 bg-red-600 md:block ${reversed
             ? "right-1/2 mr-3 origin-right"
             : "left-1/2 ml-3 origin-left"
-        }`}
+          }`}
       />
 
       {/* IMAGE */}
@@ -210,9 +227,8 @@ function ServiceCard({
           ease: [0.22, 1, 0.36, 1],
         }}
         whileHover={{ y: -8 }}
-        className={`group relative ${
-          reversed ? "md:order-2" : ""
-        }`}
+        className={`group relative ${reversed ? "md:order-2" : ""
+          }`}
       >
         <Link
           href={service.href}
@@ -259,9 +275,8 @@ function ServiceCard({
           delay: 0.2,
           ease: [0.22, 1, 0.36, 1],
         }}
-        className={`max-w-xl ${
-          reversed ? "md:order-1 md:pr-10" : "md:pl-10"
-        }`}
+        className={`max-w-xl ${reversed ? "md:order-1 md:pr-10" : "md:pl-10"
+          }`}
       >
         <motion.p
           initial={{ opacity: 0 }}
@@ -412,7 +427,7 @@ function MobileServiceCard({
               delay: 0.3,
               duration: 0.45,
             }}
-            className="mt-4 h-1 bg-red-600"
+            className="mt-4 h-1 bg-blue-500"
           />
 
           <p className="mt-4 text-sm leading-7 text-gray-600 sm:text-base">

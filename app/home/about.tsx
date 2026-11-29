@@ -47,7 +47,7 @@ export default function AboutSection() {
                             <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
 
                             <div className="absolute bottom-8 left-8 right-8">
-                                <p className="mb-2 text-2xs font-semibold uppercase tracking-[0.3em] text-red-600">
+                                <p className="mb-2 text-2xs font-semibold uppercase tracking-[0.3em] text-blue-500">
                                     OTAOB International
                                 </p>
                                 <h3 className="max-w-sm text-3xl font-bold leading-tight text-white sm:text-4xl">
@@ -56,7 +56,7 @@ export default function AboutSection() {
                             </div>
                         </div>
 
-                        <div className="absolute -bottom-5 -left-5 h-40 w-40 rounded-2xl bg-red-600 sm:-bottom-7 sm:-left-7" />
+                        <div className="absolute -bottom-5 -left-5 h-40 w-40 rounded-2xl bg-blue-500 sm:-bottom-7 sm:-left-7" />
 
                         <motion.div
                             initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 20 }}
@@ -71,7 +71,7 @@ export default function AboutSection() {
                             <span className="mt-2 block text-lg font-semibold">
                                 Quality. Trust. Excellence.
                             </span>
-                            <div className="mt-3 h-1 w-12 rounded-full bg-red-600" />
+                            <div className="mt-3 h-1 w-12 rounded-full bg-blue-500" />
                         </motion.div>
                     </motion.div>
 
@@ -89,7 +89,7 @@ export default function AboutSection() {
                         className="relative z-10"
                     >
                         <motion.div variants={fadeUp} className="mb-7 flex items-center gap-3">
-                            <span className="text-xs font-bold uppercase tracking-[0.3em] text-red-600">
+                            <span className="text-xs font-bold uppercase tracking-[0.3em] text-blue-500">
                                 Get to know us
                             </span>
                         </motion.div>
@@ -99,7 +99,7 @@ export default function AboutSection() {
                             className="max-w-xl text-4xl font-extrabold leading-[1.12] tracking-tight text-[#171717] sm:text-5xl lg:text-6xl"
                         >
                             More than a name.
-                            <span className="mt-2 block text-red-600">
+                            <span className="mt-2 block text-blue-500">
                                 A commitment to excellence.
                             </span>
                         </motion.h2>
@@ -127,7 +127,7 @@ export default function AboutSection() {
                             className="mt-9 grid grid-cols-2 gap-5 border-y border-black/10 py-6"
                         >
                             <div>
-                                <span className="mb-2 block h-1 w-8 bg-red-600" />
+                                <span className="mb-2 block h-1 w-8 bg-blue-500" />
                                 <h3 className="font-bold text-[#171717]">
                                     Client Focused
                                 </h3>
@@ -137,7 +137,7 @@ export default function AboutSection() {
                             </div>
 
                             <div>
-                                <span className="mb-2 block h-1 w-8 bg-red-600" />
+                                <span className="mb-2 block h-1 w-8 bg-blue-500" />
                                 <h3 className="font-bold text-[#171717]">
                                     Quality Driven
                                 </h3>
@@ -150,11 +150,11 @@ export default function AboutSection() {
                         <motion.div variants={fadeUp} className="mt-9">
                             <Link
                                 href="/about"
-                                className="group inline-flex items-center gap-5 rounded-full bg-[#171717] py-4 pl-7 pr-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-red-600"
+                                className="group inline-flex items-center gap-5 rounded-full bg-[#171717] py-4 pl-7 pr-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-blue-500"
                             >
                                 Discover Our Story
 
-                                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 transition-all duration-300 group-hover:bg-white group-hover:text-red-600">
+                                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 transition-all duration-300 group-hover:bg-white group-hover:text-blue-500">
                                     <ArrowUpRight
                                         size={19}
                                         className="transition-transform duration-300 group-hover:rotate-45"

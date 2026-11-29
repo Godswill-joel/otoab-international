@@ -21,7 +21,7 @@ export default function ServicesSection() {
             className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
             style={{
                 backgroundImage:
-                    "url('https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795652226/Otaob-services_tgvujf.jpg')",
+                    "url('https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795602867/construction_bbhdgj.jpg')",
                 backgroundSize: "cover",
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
@@ -49,20 +49,20 @@ export default function ServicesSection() {
                     }}
                     className="mx-auto mb-16 max-w-3xl text-center"
                 >
-                    <span className="mb-5 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-red-600">
-                        <span className="h-[2px] w-8 bg-red-600" />
+                    <span className="mb-5 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-blue-500">
+                        <span className="h-[2px] w-8 bg-blue-500" />
                         What We Do
-                        <span className="h-[2px] w-8 bg-red-600" />
+                        <span className="h-[2px] w-8 bg-blue-500" />
                     </span>
 
                     <h2 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
                         Our{" "}
-                        <span className="text-red-600">
+                        <span className="text-blue-500">
                             Services
                         </span>
                     </h2>
 
-                    <div className="mx-auto mt-6 h-[3px] w-24 rounded-full bg-red-600" />
+                    <div className="mx-auto mt-6 h-[3px] w-24 rounded-full bg-blue-500" />
 
                     <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-white/85 sm:text-lg">
                         Delivering dependable engineering, construction
@@ -113,19 +113,19 @@ export default function ServicesSection() {
                                     0{service.id}
                                 </span>
 
-                                <span className="absolute bottom-0 left-0 h-1 w-16 bg-red-600 transition-all duration-500 group-hover:w-full" />
+                                <span className="absolute bottom-0 left-0 h-1 w-16 bg-blue-500 transition-all duration-500 group-hover:w-full" />
                             </Link>
 
                             <div className="relative p-7 sm:p-8">
                                 <div className="mb-4 flex items-center justify-between gap-3">
                                     <h3 className="text-2xl font-extrabold tracking-tight text-white">
                                         {service.title}
-                                        <span className="ml-1 text-red-600">
+                                        <span className="ml-1 text-blue-600">
                                             {service.subtitle}
                                         </span>
                                     </h3>
 
-                                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-red-600 transition-all duration-300 group-hover:rotate-45 group-hover:bg-red-600 group-hover:text-white">
+                                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-blue-600 transition-all duration-300 group-hover:rotate-45 group-hover:bg-blue-500 group-hover:text-white">
                                         <ArrowUpRight size={20} />
                                     </span>
                                 </div>
@@ -136,7 +136,7 @@ export default function ServicesSection() {
 
                                 <Link
                                     href={service.href}
-                                    className="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-red-600 transition-colors duration-300 hover:text-white"
+                                    className="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-blue-500 transition-colors duration-300 hover:text-white"
                                 >
                                     Explore Service
                                     <ArrowUpRight

@@ -82,9 +82,9 @@ export default function HeroBanner({
               initial={{ opacity: 0, x: shouldReduceMotion ? 0 : -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="mb-5 flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.25em] text-red-400"
+              className="mb-5 flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.25em] text-blue-500"
             >
-              <span className="h-[2px] w-9 bg-red-500" />
+              <span className="h-[2px] w-9 bg-blue-500" />
               {eyebrow}
             </motion.p>
           )}
@@ -105,7 +105,7 @@ export default function HeroBanner({
           {buttonText && (
             <Link
               href={buttonLink}
-              className="group inline-flex items-center justify-center gap-3 rounded-md bg-red-600 px-8 py-3 text-base font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-red-700 hover:shadow-lg hover:shadow-red-600/20"
+              className="group inline-flex items-center justify-center gap-3 rounded-md bg-blue-500 px-8 py-3 text-base font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-lg hover:shadow-blue-600/20"
             >
               {buttonText}
 

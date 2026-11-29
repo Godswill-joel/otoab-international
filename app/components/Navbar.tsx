@@ -107,7 +107,7 @@ export default function Navbar({ }: NavbarProps) {
             className="text-3xl sm:text-3xl font-bold tracking-tight text-white shrink-0"
           >
             OTAOB
-            <span className="text-red-600">.</span>
+            <span className="text-red-500">.</span>
           </Link>
 
 
@@ -124,7 +124,7 @@ export default function Navbar({ }: NavbarProps) {
                   <Link
                     href={link.href}
                     className={`relative text-[12px] lg:text-[14px] font-semibold uppercase tracking-[0.12em] transition-all duration-300 group ${isActive
-                      ? "text-red-500"
+                      ? "text-blue-500"
                       : "text-gray-200 hover:text-white"
                       }`}
                   >
@@ -132,7 +132,7 @@ export default function Navbar({ }: NavbarProps) {
 
 
                     <span
-                      className={`absolute -bottom-2 left-0 h-[2px] bg-red-600 transition-all duration-300 ${isActive
+                      className={`absolute -bottom-2 left-0 h-[2px] bg-blue-500 transition-all duration-300 ${isActive
                         ? "w-full"
                         : "w-0 group-hover:w-full"
                         }`}
@@ -148,7 +148,7 @@ export default function Navbar({ }: NavbarProps) {
 
           <Link
             href="/contact"
-            className="hidden md:inline-flex items-center justify-center text-[11px] lg:text-[12px] font-bold uppercase tracking-widest bg-red-600 hover:bg-white hover:text-red-600 text-white px-5 lg:px-7 py-3 border border-red-600 transition-all duration-300"
+            className="hidden md:inline-flex items-center justify-center text-[11px] lg:text-[12px] font-bold uppercase tracking-widest bg-blue-500 hover:bg-white hover:text-blue-500 text-white px-5 lg:px-7 py-3 border border-blue-500 transition-all duration-300"
           >
             Contact Us
           </Link>
@@ -208,7 +208,7 @@ export default function Navbar({ }: NavbarProps) {
             onClick={closeMenu}
             className="text-2xl font-bold tracking-widest text-white"
           >
-            OTOAB<span className="text-red-600">.</span>
+            OTOAB<span className="text-red-500">.</span>
           </Link>
 
           <button
@@ -240,8 +240,8 @@ export default function Navbar({ }: NavbarProps) {
                   ? "translate-y-0 opacity-100"
                   : "-translate-y-3 opacity-0"
                   } ${isActive
-                    ? "text-red-500"
-                    : "text-white hover:text-red-500"
+                    ? "text-blue-400"
+                    : "text-white hover:text-blue-400"
                   }`}
               >
                 {link.name}
@@ -254,7 +254,7 @@ export default function Navbar({ }: NavbarProps) {
           <Link
             href="/contact"
             onClick={closeMenu}
-            className="flex items-center justify-center w-full bg-red-600 hover:bg-red-700 text-white py-4 text-sm font-bold tracking-widest uppercase transition-colors"
+            className="flex items-center justify-center w-full bg-blue-400 hover:bg-blue-400 text-white py-4 text-sm font-bold tracking-widest uppercase transition-colors"
           >
             Get in Touch
           </Link>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Playfair_Display, DM_Sans  } from "next/font/google";
+import { Geist, Geist_Mono, Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -30,6 +30,8 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  console.log("Footer import:", Footer);
+  console.log("Footer type:", typeof Footer);
   return (
     <html
       lang="en"
@@ -40,11 +42,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Navbar />
 
           <main>
-             <SiteLoader />
+            <SiteLoader />
             {children}
           </main>
 
           <Footer />
+
         </>
       </body>
     </html>

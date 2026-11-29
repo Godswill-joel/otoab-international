@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -20,8 +21,6 @@ export default function Footer() {
 
     return (
         <footer className="relative bg-[#101010] text-white overflow-hidden">
-
-            {/* Background Image */}
             <div className="absolute inset-0">
                 <Image
                     src="https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795600959/footer_q2fdjw.jpg"
@@ -29,32 +28,23 @@ export default function Footer() {
                     fill
                     className="w-full h-full object-cover"
                 />
-
-                {/* Dark Overlay */}
                 <div className="absolute inset-0 bg-[#080d18]/60" />
             </div>
 
-            {/* Main Footer Content */}
             <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-8 lg:px-3 py-16 md:py-20">
-
-
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-10">
 
                     {/* About */}
                     <div>
-                        {/* Company Logo */}
                         <div className="h-[76px] flex items-start">
-                            <Link
-                                href="/"
-                                className="inline-block text-3xl font-extrabold tracking-wider"
-                            >
-                                OTAOB<span className="text-red-600">.</span>
+                            <Link href="/" className="inline-block text-3xl font-extrabold tracking-wider">
+                                OTAOB<span className="text-blue-500">.</span>
                             </Link>
                         </div>
 
                         <h3 className="text-lg font-bold mb-5 relative inline-block">
                             {footerData.about.title}
-                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-red-600" />
+                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-blue-500" />
                         </h3>
 
                         <p className="text-gray-300 text-sm leading-8 mt-4">
@@ -63,41 +53,35 @@ export default function Footer() {
                     </div>
 
                     {/* Office Information */}
-
-                    {/* Office Information */}
                     <div className="lg:pt-[76px]">
                         <h3 className="text-lg font-bold mb-7 relative inline-block">
                             {footerData.office.title}
-                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-red-600" />
+                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-blue-500" />
                         </h3>
 
                         <div className="space-y-5 mt-4">
-                            {/* Office Addresses */}
                             {footerData.office.address.map((line, index) => (
                                 <div key={index} className="flex items-start gap-3">
-                                    <MapPin className="w-5 h-5 text-red-500 shrink-0 mt-1" />
-
+                                    <MapPin className="w-5 h-5 text-blue-500 shrink-0 mt-1" />
                                     <address className="text-gray-300 text-sm not-italic leading-7">
                                         {line}
                                     </address>
                                 </div>
                             ))}
 
-                            {/* Email */}
                             <Link
                                 href={`mailto:${footerData.office.email}`}
                                 className="flex items-center gap-3 text-gray-300 hover:text-white text-sm transition-colors group"
                             >
-                                <Mail className="w-4 h-4 text-red-500 group-hover:text-red-400" />
+                                <Mail className="w-4 h-4 text-blue-500" />
                                 {footerData.office.email}
                             </Link>
 
-                            {/* Phone */}
                             <Link
                                 href={`tel:${footerData.office.phone.replace(/\s/g, '')}`}
                                 className="flex items-center gap-3 text-gray-300 hover:text-white text-sm transition-colors group"
                             >
-                                <Phone className="w-4 h-4 text-red-500 group-hover:text-red-400" />
+                                <Phone className="w-4 h-4 text-blue-500 group-hover:text-blue-500" />
                                 {footerData.office.phone}
                             </Link>
                         </div>
@@ -107,7 +91,7 @@ export default function Footer() {
                     <div className="lg:pt-[76px]">
                         <h3 className="text-lg font-bold mb-7 relative inline-block">
                             {footerData.links.title}
-                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-red-600" />
+                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-blue-500" />
                         </h3>
 
                         <ul className="space-y-4 mt-4">
@@ -115,7 +99,7 @@ export default function Footer() {
                                 <li key={link.name}>
                                     <Link
                                         href={link.href}
-                                        className="text-gray-300 hover:text-red-500 hover:translate-x-1 inline-block transition-all duration-300 text-sm"
+                                        className="text-gray-300 hover:text-blue-500 hover:translate-x-1 inline-block transition-all duration-300 text-sm"
                                     >
                                         {link.name}
                                     </Link>
@@ -128,7 +112,7 @@ export default function Footer() {
                     <div className="lg:pt-[76px]">
                         <h3 className="text-lg font-bold mb-7 relative inline-block">
                             Stay Connected
-                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-red-600" />
+                            <span className="absolute -bottom-3 left-0 w-12 h-0.5 bg-blue-500" />
                         </h3>
 
                         <p className="text-gray-300 text-sm leading-7 mt-4 mb-6">
@@ -152,24 +136,20 @@ export default function Footer() {
                                 <button
                                     type="submit"
                                     aria-label="Subscribe"
-                                    className="px-4 py-3.5 bg-red-600 hover:bg-red-700 transition-colors"
+                                    className="px-4 py-3.5 bg-blue-500 hover:bg-blue-500 transition-colors"
                                 >
                                     <Send className="w-4 h-4 text-white" />
                                 </button>
                             </div>
                         </form>
                     </div>
-
                 </div>
-
             </div>
 
             {/* Bottom Bar */}
             <div className="relative z-10 border-t border-white/10">
                 <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12 py-6">
-
                     <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-
                         <p className="text-center md:text-left text-gray-400 text-xs">
                             Copyright © {new Date().getFullYear()} OTOAB International.
                             All Rights Reserved.
@@ -179,17 +159,13 @@ export default function Footer() {
                             <Link href="/privacy-policy" className="hover:text-red-500 transition-colors">
                                 Privacy Policy
                             </Link>
-
                             <Link href="/terms" className="hover:text-red-500 transition-colors">
                                 Terms & Conditions
                             </Link>
                         </div>
-
                     </div>
-
                 </div>
             </div>
-
         </footer>
     );
 }

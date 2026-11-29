@@ -26,10 +26,10 @@ export default function SiteLoader() {
         >
             {/* Logo */}
             <div className="text-5xl sm:text-6xl font-black tracking-[0.12em]">
-                OTAOB<span className="text-red-600">.</span>
+                OTAOB<span className="text-blue-500">.</span>
             </div>
 
-            <div className="w-12 h-[3px] bg-red-600" />
+            <div className="w-12 h-[3px] bg-blue-500" />
 
             <h2 className="text-sm font-semibold tracking-[0.3em] uppercase">
                 OTAOB International
@@ -37,7 +37,7 @@ export default function SiteLoader() {
 
             {/* Progress */}
             <div className="w-56 sm:w-64 h-[3px] bg-white/10 overflow-hidden">
-                <div className="otoab-loader-progress h-full bg-red-600" />
+                <div className="otoab-loader-progress h-full bg-blue-500" />
             </div>
         </div>
     );

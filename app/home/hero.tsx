@@ -109,7 +109,7 @@ export default function HeroCarousel({
 
                         <Link
                             href={slide.buttonLink || "/contact"}
-                            className="inline-flex items-center justify-center bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg text-lg font-medium transition-all duration-300 hover:-translate-y-1"
+                            className="inline-flex items-center justify-center bg-blue-500 hover:bg-blue-500 text-white px-8 py-3 rounded-lg text-lg font-medium transition-all duration-300 hover:-translate-y-1"
                         >
                             {slide.buttonText || "Contact Us"}
                         </Link>

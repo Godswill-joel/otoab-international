@@ -75,16 +75,16 @@ function StatCard({
   }, [active, delay]);
 
   return (
-    <div className="group relative flex min-h-[220px] flex-col items-center justify-center overflow-hidden border border-gray-200 bg-white px-5 py-9 text-center shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-red-200 hover:shadow-xl sm:px-7">
+    <div className="group relative flex min-h-[220px] flex-col items-center justify-center overflow-hidden border border-gray-200 bg-white px-5 py-9 text-center shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl sm:px-7">
 
       {/* Red top accent */}
-      <div className="absolute left-0 right-0 top-0 h-[4px] origin-left scale-x-100 bg-red-600 transition-transform duration-500 group-hover:scale-x-100" />
+      <div className="absolute left-0 right-0 top-0 h-[4px] origin-left scale-x-100 bg-blue-500 transition-transform duration-500 group-hover:scale-x-100" />
 
       {/* Subtle decorative circle */}
       <div className="absolute -right-12 -top-12 h-32 w-32 rounded-full border-[18px] border-gray-50 transition-transform duration-700 group-hover:scale-125" />
 
       {/* Icon */}
-      <div className="relative z-10 mb-5 flex h-14 w-14 items-center justify-center text-red-600 transition-transform duration-500 group-hover:-translate-y-1">
+      <div className="relative z-10 mb-5 flex h-14 w-14 items-center justify-center text-blue-600 transition-transform duration-500 group-hover:-translate-y-1">
         {icon}
       </div>
 
@@ -94,7 +94,7 @@ function StatCard({
           {count.toLocaleString("en-US")}
         </span>
 
-        <span className="mb-[2px] text-3xl font-black leading-none text-red-600">
+        <span className="mb-[2px] text-3xl font-black leading-none text-blue-500">
           {suffix}
         </span>
       </div>
@@ -242,20 +242,20 @@ export default function TrustSection() {
             }`}
         >
           {/* Section label */}
-          <p className="mb-5 flex items-center gap-3 text-sm font-bold tracking-wide text-red-600">
+          <p className="mb-5 flex items-center gap-3 text-sm font-bold tracking-wide text-blue-500">
             Why Choose OTOAB
           </p>
 
           {/* Heading */}
           <h2 className="max-w-xl text-4xl font-black leading-[1.12] tracking-tight text-gray-900 sm:text-5xl lg:text-[54px]">
             A Commitment to
-            <span className="block text-red-600">
+            <span className="block text-blue-500">
               Excellence.
             </span>
           </h2>
 
           {/* Red divider */}
-          <div className="mt-7 h-[4px] w-24 bg-red-600" />
+          <div className="mt-7 h-[4px] w-24 bg-blue-500" />
 
           {/* Description */}
           <p className="mt-7 max-w-xl text-[15px] leading-8 text-gray-500 sm:text-base">
@@ -276,11 +276,11 @@ export default function TrustSection() {
           <motion.div variants={fadeUp} className="mt-9">
             <Link
               href="/about"
-              className="group inline-flex items-center gap-5 rounded-full bg-[#171717] py-4 pl-7 pr-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-red-600"
+              className="group inline-flex items-center gap-5 rounded-full bg-[#171717] py-4 pl-7 pr-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-blue-500"
             >
               Work with us
 
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 transition-all duration-300 group-hover:bg-white group-hover:text-red-600">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 transition-all duration-300 group-hover:bg-white group-hover:text-blue-500">
                 <ArrowUpRight
                   size={19}
                   className="transition-transform duration-300 group-hover:rotate-45"
