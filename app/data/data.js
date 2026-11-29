@@ -58,13 +58,11 @@ export const footerData = {
   office: {
     title: 'Our Office',
     address: [
-      'Office address line 1',
-      'Office address line 2',
-      'City, State',
-      'Nigeria',
+      '37 Chief Natufe Street, Bode Thomas – Babs Animashaun Road, Surulere, Lagos, Nigeria. ',
+      '8, Amadi Street, off Gospel Mission Street, Mgbuoba, Port Harcourt, Nigeria. ',
     ],
-    email: 'info@otoab.com',
-    phone: '+234 XXX XXX XXXX',
+    email: 'info@otaobinternational.com ',
+    phone: '+2347031606185',
   },
 
   links: {

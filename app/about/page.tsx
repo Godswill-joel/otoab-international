@@ -1,5 +1,7 @@
-
 import HeroBanner from "@/app/pages/banner";
+
+
+
 
 export default function AboutPage() {
   return (
@@ -14,7 +16,6 @@ export default function AboutPage() {
         height="580px"
       />
 
-      {/* Rest of your About page */}
     </main>
   );
 }

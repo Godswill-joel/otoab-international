@@ -63,6 +63,8 @@ export default function Footer() {
                     </div>
 
                     {/* Office Information */}
+
+                    {/* Office Information */}
                     <div className="lg:pt-[76px]">
                         <h3 className="text-lg font-bold mb-7 relative inline-block">
                             {footerData.office.title}
@@ -70,19 +72,18 @@ export default function Footer() {
                         </h3>
 
                         <div className="space-y-5 mt-4">
-                            <div className="flex items-start gap-3">
-                                <MapPin className="w-5 h-5 text-red-500 shrink-0 mt-1" />
+                            {/* Office Addresses */}
+                            {footerData.office.address.map((line, index) => (
+                                <div key={index} className="flex items-start gap-3">
+                                    <MapPin className="w-5 h-5 text-red-500 shrink-0 mt-1" />
 
-                                <address className="text-gray-300 text-sm not-italic leading-7">
-                                    {footerData.office.address.map((line, index) => (
-                                        <span key={index}>
-                                            {line}
-                                            {index !== footerData.office.address.length - 1 && <br />}
-                                        </span>
-                                    ))}
-                                </address>
-                            </div>
+                                    <address className="text-gray-300 text-sm not-italic leading-7">
+                                        {line}
+                                    </address>
+                                </div>
+                            ))}
 
+                            {/* Email */}
                             <Link
                                 href={`mailto:${footerData.office.email}`}
                                 className="flex items-center gap-3 text-gray-300 hover:text-white text-sm transition-colors group"
@@ -91,6 +92,7 @@ export default function Footer() {
                                 {footerData.office.email}
                             </Link>
 
+                            {/* Phone */}
                             <Link
                                 href={`tel:${footerData.office.phone.replace(/\s/g, '')}`}
                                 className="flex items-center gap-3 text-gray-300 hover:text-white text-sm transition-colors group"
