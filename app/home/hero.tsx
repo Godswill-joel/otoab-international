@@ -119,27 +119,6 @@ export default function HeroCarousel({
 
             </div>
 
-            {/* Previous button */}
-            {slides.length > 1 && (
-                <>
-                    {/* <button
-                        onClick={prevSlide}
-                        aria-label="Previous slide"
-                        className="absolute z-20 left-4 lg:left-8 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full backdrop-blur-sm transition"
-                    >
-                        <ChevronLeft size={26} />
-                    </button> */}
-
-                    {/* Next button */}
-                    {/* <button
-                        onClick={nextSlide}
-                        aria-label="Next slide"
-                        className="absolute z-20 right-4 lg:right-8 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full backdrop-blur-sm transition"
-                    >
-                        <ChevronRight size={26} />
-                    </button> */}
-                </>
-            )}
         </section>
     );
 }
