@@ -6,6 +6,7 @@ import { useState, type FormEvent } from 'react';
 import { Mail, Phone, Send, MapPin } from 'lucide-react';
 import { footerData } from '@/app/data/data';
 import Image from 'next/image';
+import logo from "@/public/img/otoablogo.png";
 
 export default function Footer() {
     const [email, setEmail] = useState('');
@@ -37,8 +38,12 @@ export default function Footer() {
                     {/* About */}
                     <div>
                         <div className="h-[76px] flex items-start">
-                            <Link href="/" className="inline-block text-3xl font-extrabold tracking-wider">
-                                OTAOB<span className="text-blue-500">.</span>
+                            <Link href="/" className="flex items-center shrink-0">
+                                <Image
+                                    src={logo}
+                                    alt="OTAOB"
+                                    className="w-[115px] h-[75px] object-contain"
+                                />
                             </Link>
                         </div>
 

@@ -3,8 +3,10 @@
 import {navLinks} from '@/app/data/data'
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import logo from "@/public/img/otoablogo.png";
 import { X } from "lucide-react";
 import { usePathname } from "next/navigation";
+import Image from 'next/image';
 
 
 interface NavbarProps {
@@ -91,24 +93,24 @@ export default function Navbar({ }: NavbarProps) {
       >
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20 flex items-center justify-between">
 
-          {/* ── COMPANY LOGO ── */}
+          {/* ── COMPANY LOGO ── */} 
 
-          {/* <Link href="/" className="flex items-center shrink-0">
-            <img
+          <Link href="/" className="flex items-center shrink-0">
+            <Image
               src={logo}
-              alt={companyName}
+              alt="OTAOB"
               className="w-[115px] h-[75px] object-contain"
             />
-          </Link> */}
+          </Link>
 
-          {/* Temporary brand text until logo is enabled */}
+          {/* Temporary brand text until logo is enabled
           <Link
             href="/"
             className="text-3xl sm:text-3xl font-bold tracking-tight text-white shrink-0"
           >
             OTAOB
             <span className="text-red-500">.</span>
-          </Link>
+          </Link> */}
 
 
 
@@ -132,7 +134,7 @@ export default function Navbar({ }: NavbarProps) {
 
 
                     <span
-                      className={`absolute -bottom-2 left-0 h-[2px] bg-blue-500 transition-all duration-300 ${isActive
+                      className={`absolute -bottom-2 left-0 h-[2px] bg-blue-600 transition-all duration-300 ${isActive
                         ? "w-full"
                         : "w-0 group-hover:w-full"
                         }`}
@@ -148,7 +150,7 @@ export default function Navbar({ }: NavbarProps) {
 
           <Link
             href="/contact"
-            className="hidden md:inline-flex items-center justify-center text-[11px] lg:text-[12px] font-bold uppercase tracking-widest bg-blue-500 hover:bg-white hover:text-blue-500 text-white px-5 lg:px-7 py-3 border border-blue-500 transition-all duration-300"
+            className="hidden md:inline-flex items-center justify-center text-[11px] lg:text-[12px] font-bold uppercase tracking-widest bg-blue-600 hover:bg-white hover:text-blue-600 text-white px-5 lg:px-7 py-3 border border-blue-500 transition-all duration-300"
           >
             Contact Us
           </Link>
@@ -203,12 +205,12 @@ export default function Navbar({ }: NavbarProps) {
       >
        
         <div className="flex items-center justify-between px-6 py-5 border-b border-white/10">
-          <Link
-            href="/"
-            onClick={closeMenu}
-            className="text-2xl font-bold tracking-widest text-white"
-          >
-            OTOAB<span className="text-red-500">.</span>
+        <Link href="/" className="flex items-center shrink-0">
+            <Image
+              src={logo}
+              alt="OTAOB"
+              className="w-[115px] h-[75px] object-contain"
+            />
           </Link>
 
           <button
@@ -240,7 +242,7 @@ export default function Navbar({ }: NavbarProps) {
                   ? "translate-y-0 opacity-100"
                   : "-translate-y-3 opacity-0"
                   } ${isActive
-                    ? "text-blue-400"
+                    ? "text-blue-600"
                     : "text-white hover:text-blue-400"
                   }`}
               >
@@ -254,7 +256,7 @@ export default function Navbar({ }: NavbarProps) {
           <Link
             href="/contact"
             onClick={closeMenu}
-            className="flex items-center justify-center w-full bg-blue-400 hover:bg-blue-400 text-white py-4 text-sm font-bold tracking-widest uppercase transition-colors"
+            className="flex items-center justify-center w-full bg-blue-600 hover:bg-blue-600 text-white py-4 text-sm font-bold tracking-widest uppercase transition-colors"
           >
             Get in Touch
           </Link>
