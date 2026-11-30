@@ -136,7 +136,7 @@ export default function ServicesPage() {
 
                   <Link
                     href={service.href}
-                    className="mt-8 inline-flex items-center gap-4 border-b border-red-600 pb-3 text-xs font-bold uppercase tracking-[0.18em] text-[#171717] transition-colors hover:text-red-600"
+                    className="mt-8 inline-flex items-center gap-4 border-b border-red-600 pb-3 text-xs font-bold uppercase tracking-[0.18em] text-[#171717] transition-colors hover:text-blue-600"
                   >
                     Explore Service
                     <MoveUpRight
