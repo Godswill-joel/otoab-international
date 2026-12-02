@@ -6,7 +6,7 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
-export default function AboutSection() {
+export default function AboutSections() {
     const shouldReduceMotion = useReducedMotion();
 
     const fadeUp = {

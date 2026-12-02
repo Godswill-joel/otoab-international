@@ -3,50 +3,46 @@ export const navLinks = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
   { name: "Our Services", href: "/services" },
-  { name: "Our Products", href: "/products" },
 ];
-
 
 export const homeSlides = [
   {
     id: 1,
-    title: "Fabrication Services",
+    title: "HSE Management & Compliance",
     description:
-      "Our workshop is equipped for precise fabrication of structural steel, pipe spools, pressure vessels, and custom components. We combine skilled craftsmanship with rigorous quality control to meet your detailed design and operational demands.",
-    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795559266/hero-imageot_f51g3p.jpg",
+      "Promoting a strong health, safety and environmental culture through effective HSE management systems, workplace policies, regulatory awareness and continuous compliance monitoring.",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1796117045/safetyline_rc5vsb.jpg",
     buttonText: "Contact Us",
     buttonLink: "/contact",
   },
   {
     id: 2,
-    title: "Engineering Excellence",
+    title: "Risk Assessment & Hazard Control",
     description:
-      "We provide reliable engineering solutions, technical expertise and innovative approaches to complex industrial challenges.",
+      "Identifying workplace hazards, evaluating operational risks and implementing practical control measures to support safer working environments across engineering, construction and industrial operations.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795602868/hero4_saffrw.jpg",
     buttonText: "Explore Services",
     buttonLink: "/services",
   },
   {
-    
     id: 3,
-    title: "Industrial Solutions",
+    title: "Occupational Health & Safety",
     description:
-      "Delivering quality industrial equipment, products and services designed to support efficient and sustainable operations.",
+      "Encouraging workplace safety through employee awareness, HSE training, safe work procedures, regular inspections and proactive measures that help prevent workplace incidents and occupational risks.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795602868/hero2_ct8l4t.jpg",
     buttonText: "Our Products",
     buttonLink: "/products",
   },
   {
     id: 4,
-    title: "Oil and Gas Services",
+    title: "Environmental Protection & Emergency Preparedness",
     description:
-      "Supporting the energy sector with dependable technical services, quality workmanship and professional project execution.",
-    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795602867/about_wi3jsr.jpg",
+      "Supporting responsible industrial operations through environmental risk management, pollution prevention, emergency planning and preparedness to protect people, property and the environment.",
+    image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1796117045/safety_euh7j6.jpg",
     buttonText: "Learn More",
     buttonLink: "/services",
   },
 ];
-
 
 export const footerData = {
   about: {

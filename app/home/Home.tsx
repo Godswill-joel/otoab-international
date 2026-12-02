@@ -1,8 +1,8 @@
 import HeroCarousel from "../home/hero";
 import { homeSlides } from "@/app/data/data";
-import AboutSection from "./about";
 import ServicesSection from "./services";
 import TrustSection from "./trust";
+import AboutSections from "./about";
 
 export default function Home() {
     return (
@@ -14,7 +14,7 @@ export default function Home() {
                 interval={6000}
                 height="min-h-[620px]"
             />
-            <AboutSection />
+            <AboutSections />
             <ServicesSection />
             <TrustSection />
 
