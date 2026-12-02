@@ -73,59 +73,60 @@ export const footerData = {
   },
 };
 
+
 export const services = [
   {
     id: 1,
-    title: "Mechanical",
-    subtitle: "& HVAC",
+    title: "Safety",
+    subtitle: "Supervision",
     description:
-      "HVAC, refrigeration, ventilation, ductwork and mechanical equipment installation.",
+      "On-site HSE supervision, monitoring of work activities, safety observations and guidance to encourage safe working practices across project operations.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795735113/769e6a288e801a8357ae7d51fdcbbe12_xolfvs.jpg",
-    href: "/services#mechanical",
+    href: "/services#safety-supervision",
   },
   {
     id: 2,
-    title: "Electrical",
-    subtitle: "Services",
+    title: "Incident",
+    subtitle: "Investigation",
     description:
-      "Electrical installation, lighting, power distribution, generators and testing services.",
+      "Structured investigation of workplace incidents and near misses, identification of contributing factors and recommendations for corrective and preventive actions.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734832/elect_yjyvp1.jpg",
-    href: "/services#electrical",
+    href: "/services#incident-investigation",
   },
   {
     id: 3,
-    title: "Plumbing",
-    subtitle: "Services",
+    title: "Permit to",
+    subtitle: "Work Systems",
     description:
-      "Water supply, drainage, sewage, pumps and sanitary plumbing solutions.",
+      "Support for permit-to-work procedures, including work authorisation, safety precautions and coordination of higher-risk activities.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734262/plumbing_q1pua1.jpg",
-    href: "/services#plumbing",
+    href: "/services#permit-to-work",
   },
   {
     id: 4,
-    title: "Fire",
-    subtitle: "Protection",
+    title: "Emergency",
+    subtitle: "Response Planning",
     description:
-      "Fire hydrants, sprinklers, alarms, extinguishers and fire protection systems.",
+      "Development and review of emergency response procedures, evacuation arrangements, emergency drills and workplace response coordination.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734259/fire-prv_cyfhgy.jpg",
-    href: "/services#fire-protection",
+    href: "/services#emergency-response",
   },
   {
     id: 5,
-    title: "ELV",
-    subtitle: "Systems",
+    title: "HSE",
+    subtitle: "Documentation",
     description:
-      "CCTV, access control, structured cabling, intercom and smart building systems.",
+      "Preparation and review of job safety analyses, method statements, inspection checklists, toolbox talk materials and other essential HSE documentation.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734261/elv_c1xytj.jpg",
-    href: "/services#elv",
+    href: "/services#hse-documentation",
   },
   {
     id: 6,
-    title: "Facility",
-    subtitle: "Maintenance",
+    title: "Contractor",
+    subtitle: "Safety Management",
     description:
-      "Maintenance for HVAC, generators, electrical, plumbing and building systems.",
+      "HSE coordination and monitoring of contractors, including safety induction support, documentation reviews and workplace safety performance checks.",
     image: "https://res.cloudinary.com/dzhpdvoqd/image/upload/v1795734261/facility-ma_rd3bfx.jpg",
-    href: "/services#facility-maintenance",
+    href: "/services#contractor-safety",
   },
 ];
