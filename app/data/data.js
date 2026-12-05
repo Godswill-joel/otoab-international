@@ -130,3 +130,13 @@ export const services = [
     href: "/services#contractor-safety",
   },
 ];
+
+export const contact = [
+  "HSE Consultancy",
+  "Safety Supervision",
+  "Incident Investigation",
+  "Permit to Work",
+  "Emergency Response Planning",
+  "Contractor Safety Management",
+  "Other Enquiry",
+];
